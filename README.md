@@ -2,7 +2,7 @@
 
 ### 🌍 Geospatial AI Researcher | Remote Sensing and GIS Analyst | Climate-Smart Agriculture
 
-I am a **Geoinformatics professional** specializing in the fusion of **AI, remote sensing**, and **sustainability science** to enhance data-driven agriculture. My research bridges **satellite-based greenhouse gas (GHG) monitoring**, **AI-powered analytics**, and **climate-smart policy** for sustainable food systems.
+I am a "Geospatial Researcher" working at the intersection of Remote Sensing, GeoAI, and Earth Observation, with interests in agricultural applications, environmental monitoring, and geospatial data science.
 
 ---
 
@@ -17,7 +17,6 @@ I am a **Geoinformatics professional** specializing in the fusion of **AI, remot
 
 ### 🎓 Academic Background
 - **PhD (Remote Sensing & GIS)**
-- **PhD (Agriculture Science)**  
 - **MS (Agriculture) Geoinformatics** 
 - **BS (Horticulture)**
 
@@ -28,4 +27,4 @@ I am a **Geoinformatics professional** specializing in the fusion of **AI, remot
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Pj-Prajesh)
 ---
 
-> “Every pixel tells a story - challenge is teaching GeoAI to understand it.”
+> “Every pixel tells a story- the challenge is teaching GeoAI to understand it.”
